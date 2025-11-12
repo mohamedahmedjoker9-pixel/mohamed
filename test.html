@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Ahmed - CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="fade-in">
+    <div class="container">
+      <img src="images/WhatsApp Image 2025-11-12 at 7.32.31 PM.jpeg" alt="Mohamed Ahmed" class="profile-pic slide-down">
+      <div class="slide-up">
+        <h1>Mohamed Ahmed</h1>
+        <p class="title">Business Student | HR & Marketing Enthusiast</p>
+        <a href="pdf/Muhammad-Resume.pdf" class="btn" download>Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section fade-in">
+    <h2>About Me</h2>
+    <p>
+      I'm a business student at Al-Azhar University in Cairo. Passionate about HR, marketing, and content creation. 
+      I’ve worked as a recruiter and learned valuable skills in communication, teamwork, and leadership.
+    </p>
+  </section>
+
+  <section id="skills" class="section fade-in">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>Recruitment & HR Management</li>
+      <li>Marketing & Content Creation</li>
+      <li>Customer Service</li>
+      <li>Team Leadership</li>
+    </ul>
+  </section>
+
+  <section id="experience" class="section fade-in">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>HR Recruiter - Norma Global Solution</h3>
+      <p><em>Freelance | 2024</em></p>
+      <p>Screened and interviewed candidates for customer service positions, ensuring the best fit for clients.</p>
+    </div>
+
+    <div class="job">
+      <h3>Content Creator - SYS Student Activity</h3>
+      <p><em>2023</em></p>
+      <p>Created engaging content for social media and helped promote events and campaigns effectively.</p>
+    </div>
+  </section>
+
+  <section id="education" class="section fade-in">
+    <h2>Education</h2>
+    <p><strong>Al-Azhar University, Cairo</strong></p>
+    <p>Bachelor in Business Administration — 2022 - Present</p>
+  </section>
+
+  <section id="contact" class="section contact fade-in">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mohamedahmedjoker9@email.com">mohamedahmedjoker9@email.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+  </section>
+
+  <footer class="fade-in">
+    <p>© 2025 Mohamed Ahmed | Designed by Logan</p>
+  </footer>
+
+  <script>
+    // ظهور العناصر عند التمرير
+    const elements = document.querySelectorAll('.fade-in');
+    const appearOptions = {
+      threshold: 0.2,
+      rootMargin: '0px 0px -50px 0px'
+    };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    elements.forEach(el => {
+      appearOnScroll.observe(el);
+    });
+  </script>
+</body>
+</html>
